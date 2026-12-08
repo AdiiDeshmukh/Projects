@@ -19,7 +19,7 @@ Beginner developer building web apps and learning full-stack development with **
 
 ## 🚀 Featured Project
 
-### [CinemaHDX Website](https://github.com/AdiiDeshmukh/cinemahdxsite)
+### [CinemaHDX Website](https://github.com/AdiiDeshmukh/Projects/tree/main/CinemaHDX%20Site)
 A movie discovery and ticket booking web application built with Next.js (App Router), React, TypeScript, and MySQL via Drizzle ORM.
 - **Key parts:** Movie listings, booking flow, database schema, and seed data
 - **Stack:** `Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Drizzle ORM` · `MySQL`
@@ -28,6 +28,6 @@ A movie discovery and ticket booking web application built with Next.js (App Rou
 
 ## 📈 GitHub Stats
 
-![YOUR_USERNAME's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+![AdiiDeshmukh GitHub stats](https://github-readme-stats.vercel.app/api?username=AdiiDeshmukh&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AdiiDeshmukh&layout=compact&theme=tokyonight)
