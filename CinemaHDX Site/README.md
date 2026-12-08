@@ -5,7 +5,7 @@ Beginner developer building web apps and learning full-stack development with **
 - 🔭 Currently working on **CinemaHDX** — a movie browsing and booking web app built with Next.js and Drizzle ORM + MySQL
 - 🌱 Learning **TypeScript**, **Drizzle ORM**, **MySQL**, and **Git/GitHub** workflows
 - 💬 Ask me about getting started with Next.js, setting up local MySQL databases, or debugging beginner setup errors
-- 📫 Reach me at: `https://www.linkedin.com/in/aditya-deshmukh04` • `[Portfolio / Live Link]`
+- 📫 Reach me at: `[https://www.linkedin.com/in/aditya-deshmukh04]` • `[Portfolio / Live Link]`
 
 ---
 
